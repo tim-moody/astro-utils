@@ -1,0 +1,43 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Check ls-astro syntax",
+			"type": "shell",
+			"command": "python",
+			"args": [
+				"-m",
+				"py_compile",
+				"ls-astro.py"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Rebuild DSO object index",
+			"type": "shell",
+			"command": "python",
+			"args": [
+				"ls-astro.py",
+				"--force"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Rebuild LIGHT object index",
+			"type": "shell",
+			"command": "python",
+			"args": [
+				"-B",
+				"ls-astro.py",
+				"--force"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
